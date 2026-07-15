@@ -1,0 +1,43 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-inter), sans-serif;
+  background-color: #020617;
+  color: #f8fafc;
+}
+
+::selection {
+  background: rgba(37, 99, 235, 0.35);
+  color: #f8fafc;
+}
+
+.glass {
+  @apply rounded-3xl border border-white/10 bg-white/10 backdrop-blur-xl shadow-2xl shadow-slate-950/30;
+}
+
+.section-title {
+  @apply text-3xl font-semibold text-slate-100 sm:text-4xl;
+}
+
+.link-hover {
+  @apply transition duration-300 hover:text-sky-400;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-8px); }
+}
+
+.animate-float {
+  animation: float 3.2s ease-in-out infinite;
+}
